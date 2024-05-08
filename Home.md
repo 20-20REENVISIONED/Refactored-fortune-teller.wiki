@@ -10,3 +10,6 @@ Access the web app [here](https://20-20reenvisioned.github.io/Refactored-fortune
 
 For the absolute basics to getting started, see the [README.md](https://github.com/20-20REENVISIONED/Refactored-fortune-teller?tab=readme-ov-file#envision-your-destiny) file at the repository root.
 
+Links:
+
+- [[CI/CD Pipeline Documentation|CI CD Pipeline]]
