@@ -11,6 +11,7 @@ There are currently 3 [Github Actions workflows](https://docs.github.com/en/acti
 - `lint_check`: Does a linting check by running [ESLint](https://eslint.org/) on the entire directory
 - `format_check`: Checks that all of the code has been formatted via [Prettier](https://prettier.io/).
 - `jsdocs`: Generates documentation using JSDOCs and commits them to the `JSDOCs` folder.
+- `tests`: Runs [Jest](https://jestjs.io/) tests. Starts a http server and tests against that. Currently these are some E2E test and integration tests.
 
 `pages-build-deployment` (this is part of github and you won't see an associated `yml` file in the directory. Our current setup should match what's shown [here](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-from-a-branch) in the Github Docs) which runs on `push` to the `main` branch:
 
@@ -18,7 +19,7 @@ There are currently 3 [Github Actions workflows](https://docs.github.com/en/acti
 
 `testing.yml` (Post Pages Deployment Testing ) which runs after `pages-build-deployment` is completed:
 
-- `testing`: Runs [Jest](https://jestjs.io/) tests on the live Github pages website. Currently these are some E2E test and integration tests.
+- `testing`: Runs Jest tests. Does the same thing as `tests` in `main.yml` except this runs against the website that was deployed to Github Pages.
 
 
 ***
