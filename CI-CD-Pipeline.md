@@ -31,8 +31,6 @@ In addition there is one more Github workflow which you can trigger manually:
 
 ## Known Bugs/Problems
 
-- Jest tests are only run on the live website which is deployed from main after deployment. This means there is no automated testing for any other branches and the tests only run after something potentially breaking is live and visible to the public.
-
 - When there is nothing to format when running the `Auto-format code with Prettier` action (because everything is formatted already), it exits with status code 1 (failure) causing us to see a sad `❌`. Really we should exit with status code 0 (success) in such a case and get a `✅`.
 
-- `main.yml`,`testing.yml` and `format.yml` are running using depreciated versions of Node.js.
+- `main.yml` is running using a depreciated version of Node.js for the JSDoc Job.
