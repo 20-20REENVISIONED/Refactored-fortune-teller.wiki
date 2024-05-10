@@ -12,5 +12,6 @@ For the absolute basics to getting started, see the [README.md](https://github.c
 
 Links:
 
+- [[GitHub Manners|GitHub-Manners]]
 - [[JSDocs|https://20-20reenvisioned.github.io/Refactored-fortune-teller/JSDOCs/]]
 - [[CI/CD Pipeline Documentation|CI CD Pipeline]]
