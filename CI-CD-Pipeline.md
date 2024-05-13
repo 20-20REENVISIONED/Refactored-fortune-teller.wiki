@@ -33,5 +33,3 @@ In addition there is one more Github workflow which you can trigger manually:
 ## Known Bugs/Problems
 
 - When there is nothing to format when running the `Auto-format code with Prettier` action (because everything is formatted already), it exits with status code 1 (failure) causing us to see a sad `❌`. Really we should exit with status code 0 (success) in such a case and get a `✅`.
-
-- `main.yml` is running using a depreciated version of Node.js for the JSDoc Job.
